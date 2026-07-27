@@ -1,4 +1,4 @@
-name: 'Sync KeePassRPC/master to fork'
+name: 'Sync kee-org/KeePassRPC:master to fork:master'
 
 on:
   schedule:
